@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2
+
+- Speed per lane: slow stretches and the measuring point where you are now show the average speed per
+  lane, so a queue for an exit shows which lane is stuck.
+
 ## 0.1.1
 
 - Portals that show the same speed on every lane are now one line, also when the number of lanes
