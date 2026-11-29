@@ -19,3 +19,6 @@ venv/
 # OS
 .DS_Store
 Thumbs.db
+
+# Lokale Claude Code-instellingen, per machine
+.claude/settings.local.json
