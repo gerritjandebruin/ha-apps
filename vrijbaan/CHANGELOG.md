@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3
+
+- Section speed controls (trajectcontroles) on motorways: distance to the start, or to the end when you are
+  inside one.
+
 ## 0.1.2
 
 - Speed per lane: slow stretches and the measuring point where you are now show the average speed per
