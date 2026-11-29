@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.4
+
+- Section speed controls now come from OpenStreetMap (refreshed weekly), also on provincial roads and
+  in the Westerschelde tunnel, with the speed limit. Data © OpenStreetMap contributors (ODbL).
+
 ## 0.1.3
 
 - Section speed controls (trajectcontroles) on motorways: distance to the start, or to the end when you are
