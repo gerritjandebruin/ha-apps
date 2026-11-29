@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.8
+
+- Web app: section speed control shows a time bar next to the distance bar, and the average speed you may
+  still drive is no longer capped at the sign.
+
 ## 0.1.7
 
 - Section speed controls: time-dependent speed limits applied (e.g. 130 from 19:00 to 06:00), and the
