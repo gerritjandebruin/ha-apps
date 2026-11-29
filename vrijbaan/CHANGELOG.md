@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.5
+
+- Section speed controls: fall back to other Overpass servers when the main one is busy, and retry after
+  5 minutes instead of an hour while none are loaded yet.
+
 ## 0.1.4
 
 - Section speed controls now come from OpenStreetMap (refreshed weekly), also on provincial roads and
