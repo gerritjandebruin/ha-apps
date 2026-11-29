@@ -1,6 +1,6 @@
 name: "Vrijbaan"
 description: "Live matrix signs and measured speeds ahead of you on Dutch motorways, from NDW open data."
-version: "0.1.5"
+version: "0.1.6"
 slug: "vrijbaan"
 url: "https://github.com/gerritjandebruin/vrijbaan"
 arch:

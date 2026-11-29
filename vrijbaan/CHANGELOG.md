@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6
+
+- New endpoint `/api/section_controls`: all section speed controls as GeoJSON, e.g. for Kepler.gl.
+
 ## 0.1.5
 
 - Section speed controls: fall back to other Overpass servers when the main one is busy, and retry after
