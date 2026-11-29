@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.9
+
+- Web app: section speed control shows from which measured average the OM issues a fine (its measuring
+  margin), next to your own average.
+
 ## 0.1.8
 
 - Web app: section speed control shows a time bar next to the distance bar, and the average speed you may
