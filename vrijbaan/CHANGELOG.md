@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.7
+
+- Section speed controls: time-dependent speed limits applied (e.g. 130 from 19:00 to 06:00), and the
+  current section is reported so clients can show your average and the speed you may still drive.
+
 ## 0.1.6
 
 - New endpoint `/api/section_controls`: all section speed controls as GeoJSON, e.g. for Kepler.gl.
