@@ -14,6 +14,14 @@
 
 Fava is a web interface for [Beancount](https://beancount.github.io/), a double-entry bookkeeping system.
 
+### [Vrijbaan][vrijbaan]
+
+![Supports aarch64 Architecture][aarch64-shield]
+![Supports amd64 Architecture][amd64-shield]
+
+Live matrix signs and measured speeds ahead of you on Dutch motorways, from NDW open data. Uses a
+prebuilt image from a private repository; see its [documentation][vrijbaan-docs] for the registry setup.
+
 ## Installation
 
 1. Click the button above, or add the repository manually via **Settings → Add-ons → Add-on Store → ⋮ → Repositories**:
@@ -27,6 +35,8 @@ Fava is a web interface for [Beancount](https://beancount.github.io/), a double-
 _This repository was created with the help of [Claude Sonnet](https://www.anthropic.com/claude) by Anthropic._
 
 [fava]: fava/
+[vrijbaan]: vrijbaan/
+[vrijbaan-docs]: vrijbaan/DOCS.md
 [aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
 [armhf-shield]: https://img.shields.io/badge/armhf-yes-green.svg
