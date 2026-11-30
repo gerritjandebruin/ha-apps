@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.13
+
+- Back off when NDW refuses requests (HTTP 429) instead of retrying.
+
 ## 0.1.12
 
 - Test release: Home Assistant now updates the add-on automatically.
