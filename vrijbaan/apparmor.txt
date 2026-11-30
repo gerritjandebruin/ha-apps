@@ -1,0 +1,47 @@
+#include <tunables/global>
+
+# AppArmor profile for the Vrijbaan add-on. The Supervisor replaces the profile name with the add-on slug.
+# The image runs uvicorn from /app/.venv (python:3.13-slim), started by Docker's init (tini), and only
+# writes its cache and configuration to /data.
+profile vrijbaan flags=(attach_disconnected,mediate_deleted) {
+  #include <abstractions/base>
+
+  # Outbound HTTPS to NDW, DNS, and the web server on port 8000.
+  network inet stream,
+  network inet6 stream,
+  network inet dgram,
+  network inet6 dgram,
+  network unix,
+  network netlink raw,
+
+  # Docker stops the container with SIGTERM via tini.
+  signal (receive) peer=unconfined,
+  signal (send, receive) peer=@{profile_name},
+
+  # Docker init and the Python interpreter.
+  /sbin/docker-init ix,
+  /app/.venv/bin/* ix,
+  /usr/local/bin/python3* ix,
+  /bin/** ix,
+  /usr/bin/** ix,
+
+  # Code, libraries and system configuration: read only.
+  / r,
+  /app/ r,
+  /app/** r,
+  /usr/** mr,
+  /lib/** mr,
+  /etc/** r,
+  deny /app/** w,
+
+  # Persistent data (configuration table, NDW cache) and temporary files.
+  /data/ r,
+  /data/** rwlk,
+  /tmp/ r,
+  /tmp/** rwlk,
+
+  # Python and uvicorn read process and system information.
+  @{PROC}/** r,
+  /sys/** r,
+  /dev/shm/** rwlk,
+}
