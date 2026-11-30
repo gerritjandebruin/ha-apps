@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.14
+
+- Section controls: warn when matrix signs show a different speed (the section control is then off).
+
 ## 0.1.13
 
 - Back off when NDW refuses requests (HTTP 429) instead of retrying.
