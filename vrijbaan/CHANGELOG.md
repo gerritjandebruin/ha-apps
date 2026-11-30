@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.12
+
+- Test release: Home Assistant now updates the add-on automatically.
+
 ## 0.1.11
 
 - Releases: the add-on version is now updated by GitHub Actions after the image build.
