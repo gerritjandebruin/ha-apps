@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.10
+
+- Health endpoint reports the running version; releases are now scripted.
+
 ## 0.1.9
 
 - Web app: section speed control shows from which measured average the OM issues a fine (its measuring
