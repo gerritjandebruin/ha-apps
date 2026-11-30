@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.15
+
+- Own AppArmor profile, raising the security rating to 6
+
 ## 0.1.14
 
 - Section controls: warn when matrix signs show a different speed (the section control is then off).
