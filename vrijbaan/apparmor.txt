@@ -28,7 +28,7 @@ profile vrijbaan flags=(attach_disconnected,mediate_deleted) {
   # Code, libraries and system configuration: read only.
   / r,
   /app/ r,
-  /app/** r,
+  /app/** mr,
   /usr/** mr,
   /lib/** mr,
   /etc/** r,
@@ -38,7 +38,7 @@ profile vrijbaan flags=(attach_disconnected,mediate_deleted) {
   /data/ r,
   /data/** rwlk,
   /tmp/ r,
-  /tmp/** rwlk,
+  /tmp/** rwlkm,
 
   # Python and uvicorn read process and system information.
   @{PROC}/** r,
