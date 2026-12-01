@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.18
+
+- AppArmor profile: path rules again, compiled modules allowed
+
 ## 0.1.17
 
 - AppArmor profile: leave file access open so the server starts again
