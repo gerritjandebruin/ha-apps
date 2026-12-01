@@ -1,4 +1,4 @@
-# Project: hassio-addons
+# Project: ha-apps
 
 ## Fava add-on
 - Requires beancount 3.x minimum (beancount 3.x requires compilation via build-base/python3-dev)

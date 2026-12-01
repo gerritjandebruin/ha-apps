@@ -1,8 +1,8 @@
-# Home Assistant Add-ons: Gerrit Jan de Bruin
+# Home Assistant Apps: Gerrit Jan de Bruin
 
-[![Add repository to Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fgerritjandebruin%2Fhassio-addons)
+[![Add repository to Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fgerritjandebruin%2Fha-apps)
 
-## Add-ons
+## Apps
 
 ### [Fava][fava]
 
@@ -24,11 +24,11 @@ prebuilt image from a private repository; see its [documentation][vrijbaan-docs]
 
 ## Installation
 
-1. Click the button above, or add the repository manually via **Settings → Add-ons → Add-on Store → ⋮ → Repositories**:
+1. Click the button above, or add the repository manually in the app store of Home Assistant (**Settings → Apps**, then **⋮ → Repositories**). Home Assistant called apps "add-ons" before 2026.2.
    ```
-   https://github.com/gerritjandebruin/hassio-addons
+   https://github.com/gerritjandebruin/ha-apps
    ```
-2. Search for the desired add-on and click **Install**.
+2. Search for the desired app and click **Install**.
 
 ---
 
