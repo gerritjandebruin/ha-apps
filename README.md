@@ -20,7 +20,7 @@ Fava is a web interface for [Beancount](https://beancount.github.io/), a double-
 ![Supports amd64 Architecture][amd64-shield]
 
 Live matrix signs and measured speeds ahead of you on Dutch motorways, from NDW open data. Uses a
-prebuilt image from a private repository; see its [documentation][vrijbaan-docs] for the registry setup.
+prebuilt image from [vrijbaan](https://github.com/gerritjandebruin/vrijbaan); see its [documentation][vrijbaan-docs] for the registry setup.
 
 ## Installation
 
