@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.19
+
+- Remove the Open web UI button; use the add-on's own URL
+
 ## 0.1.18
 
 - AppArmor profile: path rules again, compiled modules allowed
