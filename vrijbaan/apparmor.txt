@@ -25,7 +25,26 @@ profile vrijbaan flags=(attach_disconnected,mediate_deleted) {
   /bin/** ix,
   /usr/bin/** ix,
 
-  # File access inside the container is not restricted further (as in the Home Assistant example
-  # profile); narrower path rules kept Python from loading its compiled modules.
-  file,
+  # Code, libraries and system configuration: read only. Compiled Python modules (pydantic_core,
+  # watchfiles) are mapped from /app/.venv, so that needs m as well.
+  / r,
+  /app/ r,
+  /app/** mr,
+  /usr/** mr,
+  /lib/** mr,
+  /etc/** r,
+  # Python tries to write bytecode caches next to the standard library; refuse that without logging.
+  deny /app/** wl,
+  deny /usr/** wl,
+
+  # Persistent data (configuration table, NDW cache) and temporary files.
+  /data/ r,
+  /data/** rwlk,
+  /tmp/ r,
+  /tmp/** rwlkm,
+
+  # Python and uvicorn read process and system information.
+  @{PROC}/** r,
+  /sys/** r,
+  /dev/shm/** rwlk,
 }
