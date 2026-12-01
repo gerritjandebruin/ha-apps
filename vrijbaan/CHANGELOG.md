@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.17
+
+- AppArmor profile: leave file access open so the server starts again
+
 ## 0.1.16
 
 - AppArmor profile: allow loading compiled libraries
