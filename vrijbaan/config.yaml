@@ -14,5 +14,4 @@ ports:
   8000/tcp: 8765
 ports_description:
   8000/tcp: "Web app and API"
-webui: "http://[HOST]:[PORT:8000]/"
 watchdog: "http://[HOST]:[PORT:8000]/api/health"

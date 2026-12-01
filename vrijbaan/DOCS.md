@@ -20,7 +20,8 @@ Container Registry:
 
 1. Install and start the add-on. On the first start it downloads the NDW measurement site table
    (~10 MB) to `/data`; after about half a minute the data is available.
-2. Open the web UI (port 8765 by default). On a laptop, use **Instellingen → Ritsimulatie** to drive a
+2. Open `http://<home-assistant>:8765` (there is no "Open web UI" button: it would point at the host name
+   you use for Home Assistant, which behind a reverse proxy is not the add-on host). On a laptop, use **Instellingen → Ritsimulatie** to drive a
    real route with live data.
 3. For GPS on your phone the browser requires HTTPS. Put the add-on behind a reverse proxy with a
    certificate, for example `https://vrijbaan.example.nl` → `http://<home-assistant>:8765`.
