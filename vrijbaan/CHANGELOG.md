@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.16
+
+- AppArmor profile: allow loading compiled libraries
+
 ## 0.1.15
 
 - Own AppArmor profile, raising the security rating to 6
