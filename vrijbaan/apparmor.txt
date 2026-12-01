@@ -25,23 +25,7 @@ profile vrijbaan flags=(attach_disconnected,mediate_deleted) {
   /bin/** ix,
   /usr/bin/** ix,
 
-  # Code, libraries and system configuration: read only.
-  / r,
-  /app/ r,
-  /app/** mr,
-  /usr/** mr,
-  /lib/** mr,
-  /etc/** r,
-  deny /app/** w,
-
-  # Persistent data (configuration table, NDW cache) and temporary files.
-  /data/ r,
-  /data/** rwlk,
-  /tmp/ r,
-  /tmp/** rwlkm,
-
-  # Python and uvicorn read process and system information.
-  @{PROC}/** r,
-  /sys/** r,
-  /dev/shm/** rwlk,
+  # File access inside the container is not restricted further (as in the Home Assistant example
+  # profile); narrower path rules kept Python from loading its compiled modules.
+  file,
 }
