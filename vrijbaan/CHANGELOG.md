@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.20
+
+- Vooruit-balk per meetlus (speed_points), Python 3.15, Node 24
+
 ## 0.1.19
 
 - Remove the Open web UI button; use the add-on's own URL
