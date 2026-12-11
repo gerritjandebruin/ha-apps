@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.22
+
+- Cause of jams and closures (incidents), delay in minutes, legal speed limit (RWS), bridge openings
+
 ## 0.1.21
 
 - Road matching on the NWB road network (N9, no flip-flopping at junctions), ride diagnostics, larger driving screen
