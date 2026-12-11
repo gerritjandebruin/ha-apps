@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.21
+
+- Road matching on the NWB road network (N9, no flip-flopping at junctions), ride diagnostics, larger driving screen
+
 ## 0.1.20
 
 - Vooruit-balk per meetlus (speed_points), Python 3.15, Node 24
