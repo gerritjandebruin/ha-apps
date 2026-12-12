@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.23
+
+- Wrong-way drivers as their own kind with early warning; spoken warning for section control average
+
 ## 0.1.22
 
 - Cause of jams and closures (incidents), delay in minutes, legal speed limit (RWS), bridge openings
