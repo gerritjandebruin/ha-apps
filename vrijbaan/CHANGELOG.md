@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.25
+
+- Feedback vanuit de app en de webapp; add-onoptie feedback_token
+
 ## 0.1.24
 
 - Lane advice, time left in a jam, delay against the speed limit, planned closures, web app catch-up, weekly section-control snapshot
