@@ -15,3 +15,8 @@ ports:
 ports_description:
   8000/tcp: "Web app and API"
 watchdog: "http://[HOST]:[PORT:8000]/api/health"
+# Read token for /api/feedback; empty disables reading. Set it with `uv run tools/feedback.py --token-instellen` in the vrijbaan repository.
+options:
+  feedback_token: ""
+schema:
+  feedback_token: "password?"

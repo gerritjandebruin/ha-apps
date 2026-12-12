@@ -34,8 +34,14 @@ Container Registry:
 | `/api/ahead?lat=..&lon=..` | what lies ahead of a GPS position |
 | `/api/overview` | nationwide jams and lane closures |
 | `/api/health` | data freshness; also used as the add-on watchdog |
+| `/api/feedback` | POST: feedback from the app and web app; GET: read it, with the `feedback_token` |
 
 The full API is documented in the `server/README.md` of the vrijbaan repository.
+
+## Options
+
+`feedback_token`: the token needed to read feedback (`GET /api/feedback`). Empty means reading is off;
+sending feedback always works. Feedback is stored in `/data/feedback.jsonl`, up to 20 MB.
 
 ## Resources
 
