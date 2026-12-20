@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- Updates van afhankelijkheden (Node 26, npm- en Python-pakketten); iPhone-app in de repository
+
 ## 0.2.0
 
 - Pushbericht via Home Assistant bij nieuwe feedback; demo-modus in de Android-app; app krijgt het versienummer van de server
