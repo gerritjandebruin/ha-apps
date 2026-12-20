@@ -14,9 +14,14 @@ ports:
   8000/tcp: 8765
 ports_description:
   8000/tcp: "Web app and API"
+# Calls the notify action in `feedback_notify` when new feedback comes in.
+homeassistant_api: true
 watchdog: "http://[HOST]:[PORT:8000]/api/health"
 # Read token for /api/feedback; empty disables reading. Set it with `uv run tools/feedback.py --token-instellen` in the vrijbaan repository.
+# Notify action (without `notify.`) for a push on new feedback; empty is off.
 options:
   feedback_token: ""
+  feedback_notify: ""
 schema:
   feedback_token: "password?"
+  feedback_notify: "str?"
