@@ -43,6 +43,10 @@ The full API is documented in the `server/README.md` of the vrijbaan repository.
 `feedback_token`: the token needed to read feedback (`GET /api/feedback`). Empty means reading is off;
 sending feedback always works. Feedback is stored in `/data/feedback.jsonl`, up to 20 MB.
 
+`feedback_notify`: a notify action, such as `mobile_app_fairphone_6_gj`, that gets a push notification
+for each new piece of feedback (at most one per minute; feedback in between is bundled). Empty means off.
+This is why the add-on asks for access to the Home Assistant API. Needs add-on version 0.2.0 or later.
+
 ## Resources
 
 About 100 MB of memory. Every minute, just after NDW publishes (around :10 seconds), the add-on downloads
